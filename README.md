@@ -23,3 +23,8 @@ Then open http://localhost:3001
 - Privacy Policy
 - Terms of Use
 # infinityassurance
+
+
+
+Release 0.1 
+date 17-05-2026
